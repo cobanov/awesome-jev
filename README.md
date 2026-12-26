@@ -75,6 +75,7 @@ This list favors public source code, concrete Jev usage, clear limitations, and 
 ## Provider integrations
 
 - [Cloudflare AI](https://developers.cloudflare.com/ai/models/typesafe/jev/) - Provider-maintained `typesafe/jev` integration accepting state and typed questions.
+- [Flatkey](https://docs.flatkey.ai/guides/jev) - Provider guide for `typesafe/jev-1.13` through TypeSafe's own SDKs or `POST /v1/systemone`, with a ticket-sorting example and the limits: no `jev-latest`, pictures, or box questions.
 - [Netlify AI Gateway](https://www.netlify.com/changelog/typesafe-jev-ai-gateway/) - Zero-configuration access from Netlify Functions through `@typesafe-ai/sdk`, with credentials and billing handled by Netlify.
 - [OpenRouter](https://openrouter.ai/typesafe/jev-1.13) - Provider listing for `typesafe/jev-1.13`, alongside the moving `typesafe/jev-latest` alias.
 - [Vercel AI Gateway](https://vercel.com/changelog/typesafe-ai-jev-now-available-on-ai-gateway) - `typesafe-ai/jev` through AI SDK's experimental `evaluate` interface; its Boolean primitive corresponds to TypeSafe's Noul.
